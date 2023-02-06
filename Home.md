@@ -1,5 +1,11 @@
 # ![enter image description here](https://scanoss.com/_nuxt/img/product_header_frankie.a9e054b.png)
 
+
+<script>
+require 'github/markup'
+
+GitHub::Markup.render('README.markdown', "* One\n* Two")
+</script>
 # Welcome to the SCANOSS Wiki
 
 In this page you will find information to
